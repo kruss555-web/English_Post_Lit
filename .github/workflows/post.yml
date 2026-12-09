@@ -4,7 +4,7 @@ on:
   schedule:
     # Время в UTC. Одна строка cron = один пост в день.
     # Для двух постов в день добавьте вторую строку и поставьте в Settings → Variables значение POSTS_PER_DAY = 2.
-    - cron: "0 12 * * *"
+    - cron: "0 12 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
